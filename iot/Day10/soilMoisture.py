@@ -1,4 +1,4 @@
-from Ass1 import execute_query, execute_select_query
+from database import execute_query, execute_select_query
 
 class soilMoisture:
     def __init__(self, sensor_id="", moisture_level=0.0, recorded_at=""):
